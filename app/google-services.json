@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "785297018253",
+    "project_id": "pampertemuan14",
+    "storage_bucket": "pampertemuan14.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:785297018253:android:5aae7ad94cbb6ed61841c4",
+        "android_client_info": {
+          "package_name": "com.example.pampertemuan14"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqeX-_Sjd_wBAdFIjG7OUa6CH3DUH-Nos"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
