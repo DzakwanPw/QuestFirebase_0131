@@ -1,4 +1,8 @@
 package com.example.pampertemuan14.view.route
 
-object DestinasiHome {
+import com.example.pampertemuan14.R
+
+object DestinasiHome : DestinasiNavigasi {
+    override val route = "home"
+    override val titleRes = R.string.app_name
 }
